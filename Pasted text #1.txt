@@ -1,0 +1,370 @@
+# PROJECT NAME: Pooja Store
+
+# WEBSITE TITLE: Pooja Store
+
+## 1. Project Overview
+Develop a beautiful, traditional, elegant, modern, and fully responsive multi-page **Pooja Store** website for a fictional Indian pooja products showroom.
+
+The website should showcase traditional pooja essentials, devotional products, festival collections, and spiritual accessories.
+
+**Website concept:** Product showcasing and customer enquiry website, NOT an e-commerce website.
+
+Visitors should be able to:
+
+- Explore pooja product collections.
+- Discover daily pooja essentials.
+- Browse festival collections.
+- View selected product details.
+- Learn about product uses and care.
+- Submit product enquiries.
+Do not include shopping cart, Add to Cart, Buy Now, wishlist, checkout, online payment, prices, or discount badges.
+
+Project Name and Website Title must both be exactly **Pooja Store**. Do not invent another brand name.
+
+## 2. Technology Requirements
+Use ONLY:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+Do not use React, Next.js, Bootstrap, Tailwind CSS, jQuery, or other frameworks.
+
+## 3. Design Theme
+**Theme: Temple Maroon & Sacred Saffron**
+
+Colour palette:
+
+- Primary: #702C35
+- Secondary: #C47727
+- Accent: #E8C78F
+- Background: #FFF9EE
+- Text: #352821
+- White: #FFFFFF
+Design direction:
+
+- Traditional Indian visual identity.
+- Warm and welcoming atmosphere.
+- Elegant temple-inspired details used sparingly.
+- Premium product photography.
+- Refined maroon and saffron accents.
+- Clean typography and spacious layouts.
+- Subtle animations and transitions.
+Avoid excessive religious decoration, crowded layouts, and too many decorative patterns.
+
+## 4. Header and Navigation
+Website name: **Pooja Store**
+
+Main navigation:
+
+- Home
+- Collections
+- Pooja Essentials
+- Festival Collections
+- About
+- Contact
+Include an elegant **Enquire Now** button.
+
+Keep the header clean. Use dropdown menus for secondary categories rather than displaying every category in the main navigation.
+
+### Mandatory Sticky Navbar
+
+- Sticky on every page.
+- Remains visible while scrolling.
+- Proper z-index.
+- Subtle background and shadow.
+- Functional dropdown menus.
+- Responsive mobile hamburger menu.
+
+## 5. Homepage Sections
+
+### Section 1: Hero Banner
+Create an elegant traditional Indian pooja arrangement featuring a brass diya, flowers, pooja thali, incense, and warm festive lighting.
+
+Headline:
+
+**Everything for Your Sacred Moments**
+
+Supporting text:
+
+"Explore traditional pooja essentials and devotional collections for daily worship, festivals, and special occasions."
+
+Buttons:
+
+- Explore Collections
+- Enquire Now
+
+### Section 2: About Pooja Store
+Heading:
+
+**Bringing Traditional Pooja Essentials Closer to Every Home**
+
+Include a short fictional store introduction, traditional product inspiration, product variety, and customer-friendly presentation.
+
+### Section 3: Curated Product Categories
+Present the categories using attractive editorial image sections or compact category links:
+
+- Brass Diyas
+- Pooja Thalis
+- Brass Idols
+- Incense and Camphor Accessories
+- Bells and Kalash
+- Cotton Wicks
+- Pooja Accessories
+- Rangoli Products
+- Traditional Lamps
+- Festival Decorations
+Do not create 10–12 repetitive product cards. Use a combination of image-led category panels, text links, and grouped collections.
+
+### Section 4: Daily Pooja Essentials
+Showcase selected essentials such as diyas, cotton wicks, incense holders, pooja plates, and camphor accessories.
+
+Use a refined editorial layout with a few large images and concise descriptions.
+
+### Section 5: Traditional Brass Collection
+Create a premium visual section featuring:
+
+- Brass diyas.
+- Brass bells.
+- Brass kalash.
+- Brass pooja thalis.
+- Traditional brass accessories.
+Use elegant product arrangements rather than a typical online-store grid.
+
+### Section 6: Festival Collections
+Create a visually attractive festival collection section featuring:
+
+- Diwali Collection.
+- Ganesh Chaturthi Collection.
+- Navratri Collection.
+- Varalakshmi Vratham Collection.
+- Ugadi Collection.
+- Sankranti Collection.
+- Wedding Pooja Essentials.
+Present these as curated festival stories with short descriptions and collection links. Reuse existing images where appropriate instead of creating a separate image for every festival.
+
+### Section 7: Traditional Pooja Accessories
+Showcase kumkum containers, turmeric holders, pooja boxes, flower baskets, and traditional storage accessories.
+
+### Section 8: Featured Product Showcase
+Display only 4–6 selected products.
+
+Each selected design should have:
+
+- Product image.
+- Product name.
+- Category.
+- Material information, if verified.
+- Short description.
+- View Details link.
+- Enquire About This Product link.
+Use large image compositions and simple typography. Avoid repetitive small product cards, price labels, and shopping buttons.
+
+### Section 9: Pooja Setup Inspiration
+Create a visual storytelling section featuring:
+
+- Daily home pooja arrangements.
+- Festival pooja setups.
+- Traditional brass arrangements.
+- Wedding pooja arrangements.
+
+### Section 10: Why Explore Our Store
+Highlight:
+
+- Variety of Pooja Essentials.
+- Traditional Product Collections.
+- Festival-Based Collections.
+- Detailed Product Presentation.
+- Customer Enquiry Assistance.
+
+### Section 11: Testimonials
+Use fictional demo testimonials only. Do not present them as verified real customer reviews.
+
+### Section 12: Contact CTA
+Headline:
+
+**Find the Essentials for Your Next Pooja**
+
+Buttons:
+
+- Enquire Now
+- Contact Us
+
+### Section 13: FAQ
+Include concise answers to:
+
+- What pooja products are available?
+- Do you have brass pooja items?
+- Are festival collections available?
+- Can I enquire about specific products?
+- Can I request product information?
+- How can I contact the store?
+
+### Section 14: Footer
+Include:
+
+- Pooja Store.
+- Product Categories.
+- Festival Collections.
+- About.
+- Contact.
+- Fictional store address.
+- Dummy phone number.
+- Demo email.
+- Social links.
+- Copyright information.
+
+## 6. Additional Pages
+Create these responsive pages:
+
+1. Home
+2. About Us
+3. Collections
+4. Daily Pooja Essentials
+5. Brass Collection
+6. Pooja Accessories
+7. Festival Collections
+8. Diwali Collection
+9. Ganesh Chaturthi Collection
+10. Navratri Collection
+11. Wedding Pooja Essentials
+12. Pooja Setup Gallery
+13. Selected Product Details
+14. Contact Us
+15. FAQ
+Use category sections within relevant pages instead of creating too many repetitive individual category pages.
+
+## 7. Selected Product Detail Pages
+Create individual detail pages for approximately 4–6 featured products.
+
+Each page should include:
+
+- Large product image.
+- Product name.
+- Product category.
+- Material information, if verified.
+- Simple product description.
+- Usage information.
+- Care instructions, where appropriate.
+- Related collection links.
+- Enquiry button.
+Do not include prices, purchase buttons, cart features, or payment options.
+
+## 8. Product Gallery
+Implement:
+
+- Simple category navigation.
+- Responsive image layouts.
+- Image lightbox.
+- Previous and next image controls.
+- Smooth transitions.
+- Product detail navigation.
+Keep the gallery small and curated.
+
+## 9. Product Enquiry Form
+Include:
+
+- Full Name.
+- Email Address.
+- Phone Number.
+- Product Category.
+- Product Interested In.
+- Quantity Enquiry (optional).
+- Message.
+Add client-side validation and demo submission feedback.
+
+Do not connect a real backend, payment service, or order-processing system. Clearly indicate that submission is a frontend demo.
+
+## 10. Image Limit — Strict Requirement
+**Use fewer than 15 unique image assets across the entire website. Target approximately 12–14 images maximum.**
+
+Suggested filenames:
+
+1. `hero-pooja-store.jpg`
+2. `pooja-store-about.jpg`
+3. `brass-diya.jpg`
+4. `pooja-thali.jpg`
+5. `brass-idols.jpg`
+6. `incense-accessories.jpg`
+7. `brass-collection.jpg`
+8. `pooja-accessories.jpg`
+9. `traditional-lamps.jpg`
+10. `diwali-collection.jpg`
+11. `festival-pooja-setup.jpg`
+12. `pooja-setup-home.jpg`
+13. `kumkum-containers.jpg`
+14. `pooja-product-gallery.jpg`
+Important image instructions:
+
+- Do not exceed 14 unique image files.
+- Reuse the same local images intelligently across different pages.
+- Use different crops, aspect ratios, and layouts to create visual variety.
+- Do not generate additional images for every category or festival.
+- Use CSS-based visual placeholders when an image is unavailable.
+- Do not download copyrighted photographs or use real company branding.
+Store all images inside `assets/images/`.
+
+## 11. Sticky Navbar and WhatsApp Icon
+
+### Sticky Navbar
+Keep the navigation visible at the top on every page while scrolling. Use a suitable z-index, refined background, and subtle shadow.
+
+### Floating WhatsApp Icon
+Display a fixed WhatsApp-style icon at the bottom-right corner on every page and every device.
+
+Requirements:
+
+- Fixed positioning.
+- Green WhatsApp-style icon.
+- Always visible while scrolling.
+- Subtle hover and pulse animation.
+- Tooltip: "Enquire About Pooja Products".
+- Fictional demo WhatsApp number only.
+- Proper mobile spacing.
+- No overlap with important content.
+
+## 12. Responsive Requirements
+Ensure the complete website works on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Small mobile devices.
+Use CSS Grid, Flexbox, mobile-first layouts, responsive images, fluid typography, and touch-friendly buttons.
+
+Prevent horizontal scrolling, image overflow, overlapping sections, and broken navigation.
+
+## 13. Fictional Demo Contact Details
+Use fictional information only:
+
+- Phone: +91 00000 00000
+- Email: [info@poojastoredemo.example](mailto:info@poojastoredemo.example)
+- Address: Plot 00, Demo Avenue, Hyderabad, Telangana, India
+Do not use real business names, addresses, phone numbers, customer details, or copyrighted product descriptions.
+
+## 14. Final Design Direction
+The finished website must look like a **premium traditional Indian pooja products showroom presentation website**.
+
+Prioritise:
+
+- Elegant traditional product photography.
+- Curated product collections.
+- Festival storytelling.
+- Beautiful brass product arrangements.
+- Spacious editorial layouts.
+- Refined maroon and saffron colour palette.
+- Simple product information.
+- Customer enquiry experience.
+Avoid:
+
+- E-commerce-style product grids.
+- Too many small product cards.
+- Shopping cart icons.
+- Prices and discount badges.
+- Add to Cart and Buy Now buttons.
+- Excessive images.
+- Crowded category sections.
+- Unnecessary decorative elements.
+The website should feel like a beautifully designed digital showroom where visitors explore traditional pooja essentials and contact the store for product enquiries—not an online shopping platform.
+
+Before completion, test all navigation links, dropdown menus, gallery interactions, enquiry form validation, sticky navbar behaviour, WhatsApp positioning, and responsive layouts.
